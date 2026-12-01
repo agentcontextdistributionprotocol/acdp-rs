@@ -265,7 +265,7 @@ axum         = { version = "0.8", default-features = false, features = ["json", 
 # optional dependency on for the *production* `rustls` that reqwest uses,
 # putting aws-lc-rs/aws-lc-sys on a normal edge (so cargo-vet would demand
 # `safe-to-deploy` for them). See DECISIONS.md (aws-lc dropped, #339).
-axum-server  = { version = "0.8", default-features = false, features = ["tls-rustls-no-provider"] }
+axum-server  = { version = "0.9", default-features = false, features = ["tls-rustls-no-provider"] }
 # rustls 0.23 requires the process to install a crypto provider before
 # the first TLS handshake. The harness installs `ring`, the same provider
 # every production build already uses via reqwest's `rustls-tls`, so the
